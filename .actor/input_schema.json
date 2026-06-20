@@ -1,0 +1,15 @@
+{
+    "title": "Current Affairs Web Scraper Input",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "url": {
+            "title": "Coaching Website URL",
+            "type": "string",
+            "description": "Enter the specific daily current affairs page URL to scrape.",
+            "editor": "textfield",
+            "prefill": "https://example.com"
+        }
+    },
+    "required": ["url"]
+}

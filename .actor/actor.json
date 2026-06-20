@@ -1,0 +1,15 @@
+{
+	"$schema": "https://apify.com/schemas/v1/actor.ide.json",
+	"actorSpecification": 1,
+	"name": "current-affairs-scraper",
+	"title": "Empty Python project",
+	"description": "Empty project in Python.",
+	"version": "0.0",
+	"input": "./input_schema.json",
+	"buildTag": "latest",
+	"meta": {
+		"templateId": "python-empty",
+		"generatedBy": "Cursor with Composer"
+	},
+	"dockerfile": "../Dockerfile"
+}
